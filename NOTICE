@@ -1,0 +1,12 @@
+SwiftUIConfigurationFirebaseSDK
+Copyright (c) 2026 Valeriy Malishevskyi
+
+This project uses:
+
+- Firebase Apple SDK by Google LLC
+  https://github.com/firebase/firebase-ios-sdk
+  Licensed under Apache License 2.0
+
+- swift-configuration by Apple Inc.
+  https://github.com/apple/swift-configuration
+  Licensed under Apache License 2.0
