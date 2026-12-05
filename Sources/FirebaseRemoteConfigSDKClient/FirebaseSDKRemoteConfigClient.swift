@@ -1,8 +1,3 @@
-//
-//  FirebaseSDKRemoteConfigClient.swift
-//  FirebaseRemoteConfigSDKClient
-//
-
 import Foundation
 import FirebaseRemoteConfig
 import FirebaseRemoteConfigProvider

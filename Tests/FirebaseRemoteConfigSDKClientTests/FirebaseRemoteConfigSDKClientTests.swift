@@ -1,8 +1,3 @@
-//
-//  FirebaseRemoteConfigSDKClientTests.swift
-//  FirebaseRemoteConfigSDKClientTests
-//
-
 import Testing
 import Configuration
 import FirebaseRemoteConfig
