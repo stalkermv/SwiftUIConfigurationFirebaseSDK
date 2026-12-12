@@ -69,6 +69,7 @@ jobs:
               -scheme SwiftUIConfigurationFirebaseSDK \
               -destination "generic/platform=$1" \
               -derivedDataPath "${RUNNER_TEMP:-/tmp}/derived" \
+              -skipMacroValidation \
               CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$log"
             return "${PIPESTATUS[0]}"
           }
