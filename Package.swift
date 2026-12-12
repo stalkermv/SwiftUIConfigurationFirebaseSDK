@@ -21,6 +21,8 @@ let package = Package(
         .package(url: "https://github.com/stalkermv/SwiftUIConfigurationFirebase.git", branch: "main"),
         .package(url: "https://github.com/apple/swift-configuration.git", from: "1.2.1"),
         .package(url: "https://github.com/firebase/firebase-ios-sdk", from: "12.17.0"),
+        // Documentation generation
+        .package(url: "https://github.com/apple/swift-docc-plugin", from: "1.4.0"),
     ],
     targets: [
         .target(

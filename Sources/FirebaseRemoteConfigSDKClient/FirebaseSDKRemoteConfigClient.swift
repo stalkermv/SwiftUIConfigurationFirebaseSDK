@@ -2,7 +2,7 @@ import Foundation
 import FirebaseRemoteConfig
 import FirebaseRemoteConfigProvider
 
-/// A ``FirebaseRemoteConfigClient`` backed by the Firebase SDK's `RemoteConfig`.
+/// A `FirebaseRemoteConfigClient` backed by the Firebase SDK's `RemoteConfig`.
 public final class FirebaseSDKRemoteConfigClient: @unchecked Sendable, FirebaseRemoteConfigClient {
     public let providerName: String
     private let remoteConfig: RemoteConfig

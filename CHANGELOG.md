@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- A DocC catalog with an overview and a getting started article, and a CI job that builds it without warnings.
 - `FirebaseSDKRemoteConfigClient`, a `FirebaseRemoteConfigClient` backed by the Firebase SDK's
   `RemoteConfig`.
 - `FirebaseRemoteConfigProvider(remoteConfig:providerName:)`.
